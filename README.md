@@ -1,5 +1,7 @@
 # ExpenseTracker
 
+![CI](https://github.com/hemanth0banka/ExpenseTracker/actions/workflows/ci.yml/badge.svg)
+
 A web-based expense management application with account authentication, expense operations, progress and ranking views, AI-assisted queries, and a premium feature area.
 
 ## Overview
